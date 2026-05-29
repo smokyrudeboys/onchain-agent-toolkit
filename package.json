@@ -1,0 +1,40 @@
+{
+  "name": "onchain-agent-toolkit",
+  "version": "0.1.0",
+  "description": "Solana on-chain primitives for autonomous agents — bonding-curve reader, holder analyzer, bundle detector",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "keywords": [
+    "solana",
+    "pumpfun",
+    "raydium",
+    "bonding-curve",
+    "helius",
+    "on-chain",
+    "agent",
+    "autonomous"
+  ],
+  "author": "smokyrudeboys",
+  "license": "MIT",
+  "dependencies": {
+    "@solana/web3.js": "^1.98.4"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/smokyrudeboys/onchain-agent-toolkit.git"
+  }
+}
